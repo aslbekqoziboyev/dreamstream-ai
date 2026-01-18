@@ -1,0 +1,5 @@
+{
+  "name": "DreamStream AI",
+  "description": "A modern, premium AI Image Generator web application utilizing Google Gemini models.",
+  "requestFramePermissions": []
+}
